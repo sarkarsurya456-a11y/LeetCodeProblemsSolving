@@ -246,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/0020-valid-parentheses) |
+| [0155-min-stack](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/0155-min-stack) |
 | [0316-remove-duplicate-letters](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/0316-remove-duplicate-letters) |
 | [0496-next-greater-element-i](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/0682-baseball-game) |
@@ -267,4 +268,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/0316-remove-duplicate-letters) |
 | [0496-next-greater-element-i](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/0496-next-greater-element-i) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->

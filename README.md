@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/0844-backspace-string-compare) |
 | [1920-build-array-from-permutation](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/1929-concatenation-of-array) |
+| [2390-removing-stars-from-a-string](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/2390-removing-stars-from-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3174-clear-digits](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/3174-clear-digits) |
 ## Math
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/2108-find-first-palindromic-string-in-the-array) |
+| [2390-removing-stars-from-a-string](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/2390-removing-stars-from-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3110-score-of-a-string](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/3110-score-of-a-string) |
 | [3136-valid-word](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/3136-valid-word) |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2390-removing-stars-from-a-string](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/2390-removing-stars-from-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3174-clear-digits](https://github.com/sarkarsurya456-a11y/LeetCodeProblemsSolving/tree/master/3174-clear-digits) |
 ## Bracket Sequences
